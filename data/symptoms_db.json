@@ -1,0 +1,29 @@
+{
+  "common_symptoms": {
+    "fever": {
+      "urgent_if": [
+        "> 40\u00b0C",
+        "with rash",
+        "with stiff neck",
+        "persistent > 3 days"
+      ],
+      "actions": [
+        "Paracetamol",
+        "Cool sponging",
+        "Hydration"
+      ]
+    },
+    "chest_pain": {
+      "urgent_if": [
+        "radiating to arm/jaw",
+        "with sweating",
+        "with shortness of breath"
+      ],
+      "actions": [
+        "ECG",
+        "Aspirin if no contraindications",
+        "Monitor vitals"
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "cardiac": {
+    "name": "Cardiac Emergency Protocol",
+    "priority": "high",
+    "triggers": [
+      "chest pain",
+      "heart",
+      "palpitations",
+      "cardiac",
+      "angina"
+    ],
+    "actions": [
+      "Immediate ECG monitoring",
+      "Administer aspirin 325mg if no contraindications",
+      "Establish IV access with normal saline",
+      "Monitor vital signs every 5 minutes",
+      "Prepare oxygen at 4-6L/min via mask"
+    ],
+    "red_flags": [
+      "Systolic BP < 90 mmHg",
+      "Heart rate > 120 bpm or < 50 bpm",
+      "Altered mental status",
+      "Severe, crushing chest pain > 20 minutes",
+      "Pain radiating to jaw/left arm",
+      "Associated nausea/vomiting/sweating"
+    ]
+  },
+  "respiratory": {
+    "name": "Respiratory Distress Protocol",
+    "priority": "high",
+    "triggers": [
+      "breathing difficulty",
+      "respiratory",
+      "asthma",
+      "cough",
+      "wheeze",
+      "shortness of breath"
+    ],
+    "actions": [
+      "Administer oxygen to maintain SpO2 > 92%",
+      "Position patient upright",
+      "Monitor respiratory rate and effort",
+      "Prepare nebulizer with salbutamol if wheezing",
+      "Check peak flow if asthmatic"
+    ],
+    "red_flags": [
+      "Respiratory rate > 30 or < 8",
+      "SpO2 < 90% on room air",
+      "Inability to speak full sentences",
+      "Use of accessory muscles",
+      "Cyanosis"
+    ]
+  },
+  "trauma": {
+    "name": "Trauma Assessment Protocol",
+    "priority": "high",
+    "triggers": [
+      "injury",
+      "trauma",
+      "fall",
+      "accident",
+      "bleeding",
+      "fracture"
+    ],
+    "actions": [
+      "Follow ABCDE approach (Airway, Breathing, Circulation, Disability, Exposure)",
+      "Control bleeding with direct pressure",
+      "Immobilize suspected fractures",
+      "Assess Glasgow Coma Scale",
+      "Check for other injuries"
+    ]
+  }
+}
